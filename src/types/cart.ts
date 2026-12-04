@@ -1,10 +1,9 @@
-import type { DeliveryOption } from "./shipping";
 
 export type CartItem = {
   productId: string;
   quantity: number;
   selectedOptions: SelectedOption[];
-  deliveryOption: DeliveryOption;
+  deliveryOption: 'free' | 'standard' | 'express';
 };
 
 export type SelectedOption = {
