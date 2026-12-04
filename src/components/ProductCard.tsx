@@ -41,6 +41,7 @@ export function ProductCard({ product, onAddToCart }: ProductCardProps) {
         </p>
       </div>
       <select
+        className="product-quantity-select"
         value={quantity}
         onChange={(event) => {
           setQuantity(Number(event.target.value));
@@ -57,9 +58,10 @@ export function ProductCard({ product, onAddToCart }: ProductCardProps) {
       {product.options.map((option) => {
         return (
           <div
+            className="product-option-row"
             key={option.name}
           >
-            <p>{option.name}</p>
+            <span>{option.name}: </span>
             <select
               onChange={(event) => {
                 setSelectedOptions((currentSelectedOptions) => {

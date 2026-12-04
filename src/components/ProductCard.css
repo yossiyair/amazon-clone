@@ -61,3 +61,6 @@
   width: 20px;
 }
 
+.product-quantity-select, .product-option-row {
+  margin-bottom: 12px;
+}
