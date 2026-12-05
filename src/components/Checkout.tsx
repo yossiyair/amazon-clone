@@ -53,7 +53,7 @@ export function Checkout({ filteredCartProducts, onUpdateDeliveryOption }: Check
                 <legend>Choose a delivery option</legend>
 
                 <label className="delivery-option">
-                  <input
+                  <input 
                     type="radio"
                     name={`delivery-${key}`}
                     value="free"
@@ -64,7 +64,7 @@ export function Checkout({ filteredCartProducts, onUpdateDeliveryOption }: Check
                         selectedOptions: cartProduct.selectedOptions
                       });
                     }}
-                    defaultChecked
+                    checked={cartProduct.deliveryOption === 'free'}
                   />
 
                   <span className="delivery-option-details">
@@ -89,6 +89,7 @@ export function Checkout({ filteredCartProducts, onUpdateDeliveryOption }: Check
                         selectedOptions: cartProduct.selectedOptions
                       });
                     }}
+                    checked={cartProduct.deliveryOption === 'standard'}
                   />
 
                   <span className="delivery-option-details">
@@ -113,6 +114,7 @@ export function Checkout({ filteredCartProducts, onUpdateDeliveryOption }: Check
                         selectedOptions: cartProduct.selectedOptions
                       });
                     }}
+                    checked={cartProduct.deliveryOption === 'express'}
                   />
 
                   <span className="delivery-option-details">
@@ -131,6 +133,5 @@ export function Checkout({ filteredCartProducts, onUpdateDeliveryOption }: Check
       })
       }
     </>
-
   )
 }
