@@ -4,6 +4,7 @@ import SearchLogo from "../assets/icons/Search icon.svg"
 import AccountLogo from "../assets/icons/Account icon.svg"
 import CartLogo from "../assets/icons/Cart vector.svg"
 import type { CartItem } from "../types/cart";
+import { Link } from "react-router";
 
 type NavbarProps = {
   cart: CartItem[];
@@ -78,7 +79,7 @@ export function Navbar({ cart }: NavbarProps) {
           </a>
 
           {/* Cart */}
-          <a href="#" className="navbar-cart">
+          <Link to="/checkout" className="navbar-cart">
             <div className="navbar-cart-container">
               <div className="navbar-cart-icon-container" >
                 <img className="navbar-cart-icon" aria-hidden="true" src={CartLogo} />
@@ -87,7 +88,7 @@ export function Navbar({ cart }: NavbarProps) {
 
               <span className="navbar-cart-text">Cart</span>
             </div>
-          </a>
+          </Link>
         </div>
       </div>
 
